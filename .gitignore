@@ -1,0 +1,14 @@
+# Java / Maven
+target/
+*.class
+*.jar
+.idea/
+*.iml
+
+# Node / React / Vite
+node_modules/
+dist/
+.env
+
+# macOS
+.DS_Store
